@@ -99,6 +99,16 @@ img{
     border-radius: 50%;
 }
 
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75em 1.5em;
+    margin: 1.5em 0 2em;
+    padding: 0 1em;
+    font-size: 16px;
+}
+
 .code_link{
     color:#333;
     font-size: 3rem;
